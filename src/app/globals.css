@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Grotesk:wght@300;400;500;700&display=swap');
+@import 'leaflet/dist/leaflet.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-dark: #050505;
+  --bg-card: #0F0F10;
+  --primary: #CCFF00;
+  --primary-dim: #99CC00;
+  --text-main: #FFFFFF;
+  --text-muted: #888888;
+  --border: #222222;
+  --glow: 0 0 20px rgba(204, 255, 0, 0.15);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  font-family: 'Outfit', sans-serif;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+}
+
+@layer utilities {
+  .container {
+    @apply mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl;
+  }
+}
+
+/* Leaflet map styles */
+.leaflet-container {
+  background-color: var(--bg-card);
+  z-index: 0;
+}
+
+.leaflet-container a {
+  color: var(--primary);
+}
+
+.leaflet-popup-content-wrapper {
+  background-color: var(--bg-card);
+  color: var(--text-main);
+  border: 1px solid var(--border);
+}
+
+.leaflet-popup-tip {
+  background-color: var(--bg-card);
+}
+
+.leaflet-control-zoom a {
+  background-color: var(--bg-card);
+  color: var(--text-main);
+  border: 1px solid var(--border);
+}
+
+.leaflet-control-zoom a:hover {
+  background-color: var(--bg-dark);
+}
